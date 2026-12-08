@@ -1,37 +1,68 @@
 {
-  "generated_at": "2026-10-28T05:36:21.591Z",
+  "generated_at": "2026-12-08T01:55:49.798Z",
   "followers": 0,
   "repos": [
     {
-      "name": "nexustv-app",
-      "description": "",
-      "language": "",
+      "name": "anime-widget",
+      "description": "Windows 11 desktop widget: your MyAnimeList / AniList Watching and Plan to Watch anime with airing countdowns + native notifications for new episodes and new seasons",
+      "language": "Python",
       "stars": 0,
-      "url": "https://github.com/adi839/nexustv-app",
+      "url": "https://github.com/adi839/anime-widget",
       "homepage": "",
-      "updated": "2026-09-27T18:14:37Z",
-      "size": 0
-    },
-    {
-      "name": "Music-Player",
-      "description": "",
-      "language": "",
-      "stars": 0,
-      "url": "https://github.com/adi839/Music-Player",
-      "homepage": "",
-      "updated": "2026-09-09T20:00:31Z",
-      "size": 81434
+      "updated": "2026-12-08T01:50:11Z",
+      "size": 483
     },
     {
       "name": "Steam-switcher",
-      "description": "",
+      "description": "Switch Steam accounts in one click: no passwords, automatic ban check, games & hours, 6 themes. Windows.",
       "language": "Python",
       "stars": 0,
       "url": "https://github.com/adi839/Steam-switcher",
       "homepage": "",
-      "updated": "2026-01-07T06:23:42Z",
+      "updated": "2026-12-08T01:39:35Z",
       "size": 14
     }
   ],
-  "events": []
+  "events": [
+    {
+      "text": "Released a new version of anime-widget",
+      "date": "2026-12-08T01:50:11Z",
+      "repo": "adi839/anime-widget"
+    },
+    {
+      "text": "Released a new version of anime-widget",
+      "date": "2026-12-08T01:38:07Z",
+      "repo": "adi839/anime-widget"
+    },
+    {
+      "text": "Released a new version of Steam-switcher",
+      "date": "2026-12-08T01:31:06Z",
+      "repo": "adi839/Steam-switcher"
+    },
+    {
+      "text": "Released a new version of anime-widget",
+      "date": "2026-12-08T01:18:30Z",
+      "repo": "adi839/anime-widget"
+    },
+    {
+      "text": "Released a new version of anime-widget",
+      "date": "2026-12-08T01:15:43Z",
+      "repo": "adi839/anime-widget"
+    },
+    {
+      "text": "Released a new version of Steam-switcher",
+      "date": "2026-12-08T01:15:26Z",
+      "repo": "adi839/Steam-switcher"
+    },
+    {
+      "text": "Released a new version of anime-widget",
+      "date": "2026-12-07T22:31:52Z",
+      "repo": "adi839/anime-widget"
+    },
+    {
+      "text": "Released a new version of anime-widget",
+      "date": "2026-12-07T21:57:05Z",
+      "repo": "adi839/anime-widget"
+    }
+  ]
 }
