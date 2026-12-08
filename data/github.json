@@ -1,17 +1,7 @@
 {
-  "generated_at": "2026-12-08T01:55:49.798Z",
+  "generated_at": "2026-12-08T18:14:20.565Z",
   "followers": 0,
   "repos": [
-    {
-      "name": "anime-widget",
-      "description": "Windows 11 desktop widget: your MyAnimeList / AniList Watching and Plan to Watch anime with airing countdowns + native notifications for new episodes and new seasons",
-      "language": "Python",
-      "stars": 0,
-      "url": "https://github.com/adi839/anime-widget",
-      "homepage": "",
-      "updated": "2026-12-08T01:50:11Z",
-      "size": 483
-    },
     {
       "name": "Steam-switcher",
       "description": "Switch Steam accounts in one click: no passwords, automatic ban check, games & hours, 6 themes. Windows.",
@@ -19,11 +9,36 @@
       "stars": 0,
       "url": "https://github.com/adi839/Steam-switcher",
       "homepage": "",
-      "updated": "2026-12-08T01:39:35Z",
-      "size": 14
+      "updated": "2026-12-08T16:55:33Z",
+      "size": 23809
+    },
+    {
+      "name": "anime-widget",
+      "description": "Windows 11 desktop widget: your MyAnimeList / AniList Watching and Plan to Watch anime with airing countdowns + native notifications for new episodes and new seasons",
+      "language": "Python",
+      "stars": 0,
+      "url": "https://github.com/adi839/anime-widget",
+      "homepage": "",
+      "updated": "2026-12-08T16:55:06Z",
+      "size": 922
     }
   ],
   "events": [
+    {
+      "text": "Pushed 1 commit to anime-widget",
+      "date": "2026-12-08T01:48:05Z",
+      "repo": "adi839/anime-widget"
+    },
+    {
+      "text": "Released a new version of Steam-switcher",
+      "date": "2026-12-08T16:55:34Z",
+      "repo": "adi839/Steam-switcher"
+    },
+    {
+      "text": "Released a new version of anime-widget",
+      "date": "2026-12-08T16:55:07Z",
+      "repo": "adi839/anime-widget"
+    },
     {
       "text": "Released a new version of anime-widget",
       "date": "2026-12-08T01:50:11Z",
