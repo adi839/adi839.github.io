@@ -1,29 +1,79 @@
 {
-  "generated_at": "2026-12-08T18:14:20.565Z",
+  "generated_at": "2026-12-09T03:44:33.381Z",
   "followers": 0,
   "repos": [
     {
       "name": "Steam-switcher",
       "description": "Switch Steam accounts in one click: no passwords, automatic ban check, games & hours, 6 themes. Windows.",
       "language": "Python",
-      "stars": 0,
+      "stars": 2,
       "url": "https://github.com/adi839/Steam-switcher",
       "homepage": "",
-      "updated": "2026-12-08T16:55:33Z",
-      "size": 23809
+      "updated": "2026-12-08T20:38:11Z",
+      "size": 24759
     },
     {
       "name": "anime-widget",
       "description": "Windows 11 desktop widget: your MyAnimeList / AniList Watching and Plan to Watch anime with airing countdowns + native notifications for new episodes and new seasons",
       "language": "Python",
-      "stars": 0,
+      "stars": 2,
       "url": "https://github.com/adi839/anime-widget",
       "homepage": "",
-      "updated": "2026-12-08T16:55:06Z",
-      "size": 922
+      "updated": "2026-12-08T20:33:39Z",
+      "size": 929
     }
   ],
   "events": [
+    {
+      "text": "Pushed 1 commit to anime-widget",
+      "date": "2026-12-08T01:37:30Z",
+      "repo": "adi839/anime-widget"
+    },
+    {
+      "text": "Pushed 1 commit to Steam-switcher",
+      "date": "2026-12-08T01:16:46Z",
+      "repo": "adi839/Steam-switcher"
+    },
+    {
+      "text": "Pushed 1 commit to anime-widget",
+      "date": "2026-12-08T01:15:06Z",
+      "repo": "adi839/anime-widget"
+    },
+    {
+      "text": "Pushed 1 commit to anime-widget",
+      "date": "2026-12-07T22:31:24Z",
+      "repo": "adi839/anime-widget"
+    },
+    {
+      "text": "Pushed 1 commit to anime-widget",
+      "date": "2026-12-07T21:56:27Z",
+      "repo": "adi839/anime-widget"
+    },
+    {
+      "text": "Released a new version of Steam-switcher",
+      "date": "2026-12-08T20:36:52Z",
+      "repo": "adi839/Steam-switcher"
+    },
+    {
+      "text": "Released a new version of anime-widget",
+      "date": "2026-12-08T20:33:40Z",
+      "repo": "adi839/anime-widget"
+    },
+    {
+      "text": "Starred anime-widget",
+      "date": "2026-12-08T20:29:56Z",
+      "repo": "adi839/anime-widget"
+    },
+    {
+      "text": "Starred Steam-switcher",
+      "date": "2026-12-08T20:29:55Z",
+      "repo": "adi839/Steam-switcher"
+    },
+    {
+      "text": "Pushed 1 commit to Steam-switcher",
+      "date": "2026-12-08T01:30:52Z",
+      "repo": "adi839/Steam-switcher"
+    },
     {
       "text": "Pushed 1 commit to anime-widget",
       "date": "2026-12-08T01:48:05Z",
@@ -33,51 +83,6 @@
       "text": "Released a new version of Steam-switcher",
       "date": "2026-12-08T16:55:34Z",
       "repo": "adi839/Steam-switcher"
-    },
-    {
-      "text": "Released a new version of anime-widget",
-      "date": "2026-12-08T16:55:07Z",
-      "repo": "adi839/anime-widget"
-    },
-    {
-      "text": "Released a new version of anime-widget",
-      "date": "2026-12-08T01:50:11Z",
-      "repo": "adi839/anime-widget"
-    },
-    {
-      "text": "Released a new version of anime-widget",
-      "date": "2026-12-08T01:38:07Z",
-      "repo": "adi839/anime-widget"
-    },
-    {
-      "text": "Released a new version of Steam-switcher",
-      "date": "2026-12-08T01:31:06Z",
-      "repo": "adi839/Steam-switcher"
-    },
-    {
-      "text": "Released a new version of anime-widget",
-      "date": "2026-12-08T01:18:30Z",
-      "repo": "adi839/anime-widget"
-    },
-    {
-      "text": "Released a new version of anime-widget",
-      "date": "2026-12-08T01:15:43Z",
-      "repo": "adi839/anime-widget"
-    },
-    {
-      "text": "Released a new version of Steam-switcher",
-      "date": "2026-12-08T01:15:26Z",
-      "repo": "adi839/Steam-switcher"
-    },
-    {
-      "text": "Released a new version of anime-widget",
-      "date": "2026-12-07T22:31:52Z",
-      "repo": "adi839/anime-widget"
-    },
-    {
-      "text": "Released a new version of anime-widget",
-      "date": "2026-12-07T21:57:05Z",
-      "repo": "adi839/anime-widget"
     }
   ]
 }
