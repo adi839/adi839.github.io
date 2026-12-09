@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T03:44:33.381Z",
-  "followers": 0,
+  "generated_at": "2026-12-09T20:48:11.567Z",
+  "followers": 1,
   "repos": [
     {
       "name": "Steam-switcher",
@@ -16,7 +16,7 @@
       "name": "anime-widget",
       "description": "Windows 11 desktop widget: your MyAnimeList / AniList Watching and Plan to Watch anime with airing countdowns + native notifications for new episodes and new seasons",
       "language": "Python",
-      "stars": 2,
+      "stars": 3,
       "url": "https://github.com/adi839/anime-widget",
       "homepage": "",
       "updated": "2026-12-08T20:33:39Z",
@@ -24,6 +24,26 @@
     }
   ],
   "events": [
+    {
+      "text": "Pushed 1 commit to anime-widget",
+      "date": "2026-12-08T01:49:46Z",
+      "repo": "adi839/anime-widget"
+    },
+    {
+      "text": "Pushed 1 commit to Steam-switcher",
+      "date": "2026-12-08T01:35:48Z",
+      "repo": "adi839/Steam-switcher"
+    },
+    {
+      "text": "Pushed 1 commit to anime-widget",
+      "date": "2026-12-08T01:18:00Z",
+      "repo": "adi839/anime-widget"
+    },
+    {
+      "text": "Pushed 1 commit to Steam-switcher",
+      "date": "2026-12-08T01:15:08Z",
+      "repo": "adi839/Steam-switcher"
+    },
     {
       "text": "Pushed 1 commit to anime-widget",
       "date": "2026-12-08T01:37:30Z",
@@ -63,26 +83,6 @@
       "text": "Starred anime-widget",
       "date": "2026-12-08T20:29:56Z",
       "repo": "adi839/anime-widget"
-    },
-    {
-      "text": "Starred Steam-switcher",
-      "date": "2026-12-08T20:29:55Z",
-      "repo": "adi839/Steam-switcher"
-    },
-    {
-      "text": "Pushed 1 commit to Steam-switcher",
-      "date": "2026-12-08T01:30:52Z",
-      "repo": "adi839/Steam-switcher"
-    },
-    {
-      "text": "Pushed 1 commit to anime-widget",
-      "date": "2026-12-08T01:48:05Z",
-      "repo": "adi839/anime-widget"
-    },
-    {
-      "text": "Released a new version of Steam-switcher",
-      "date": "2026-12-08T16:55:34Z",
-      "repo": "adi839/Steam-switcher"
     }
   ]
 }
