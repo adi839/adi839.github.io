@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T05:50:05.429Z",
+  "generated_at": "2026-12-12T22:02:02.192Z",
   "followers": 1,
   "repos": [
     {
       "name": "resonance",
       "description": "A premium offline music player for your own music files on Windows: smart mixes, synced lyrics, gapless playback, crossfade, EQ, playlists and free legal downloads.",
       "language": "TypeScript",
-      "stars": 2,
+      "stars": 3,
       "url": "https://github.com/adi839/resonance",
       "homepage": "https://github.com/adi839/resonance/releases/latest",
       "updated": "2026-12-11T21:37:47Z",
