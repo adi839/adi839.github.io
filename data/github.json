@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:02:02.192Z",
+  "generated_at": "2026-12-13T13:20:14.379Z",
   "followers": 1,
   "repos": [
     {
@@ -9,8 +9,8 @@
       "stars": 3,
       "url": "https://github.com/adi839/resonance",
       "homepage": "https://github.com/adi839/resonance/releases/latest",
-      "updated": "2026-12-11T21:37:47Z",
-      "size": 8530
+      "updated": "2026-12-13T13:17:15Z",
+      "size": 8797
     },
     {
       "name": "Steam-switcher",
@@ -34,6 +34,16 @@
     }
   ],
   "events": [
+    {
+      "text": "Released a new version of resonance",
+      "date": "2026-12-13T13:17:15Z",
+      "repo": "adi839/resonance"
+    },
+    {
+      "text": "Released a new version of resonance",
+      "date": "2026-12-13T12:15:46Z",
+      "repo": "adi839/resonance"
+    },
     {
       "text": "Starred resonance",
       "date": "2026-12-11T23:04:04Z",
@@ -82,16 +92,6 @@
     {
       "text": "Pushed 1 commit to anime-widget",
       "date": "2026-12-08T01:18:00Z",
-      "repo": "adi839/anime-widget"
-    },
-    {
-      "text": "Pushed 1 commit to Steam-switcher",
-      "date": "2026-12-08T01:15:08Z",
-      "repo": "adi839/Steam-switcher"
-    },
-    {
-      "text": "Pushed 1 commit to anime-widget",
-      "date": "2026-12-08T01:37:30Z",
       "repo": "adi839/anime-widget"
     }
   ]
