@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-14T07:48:35.201Z",
+  "generated_at": "2026-12-15T10:01:30.985Z",
   "followers": 1,
   "repos": [
     {
       "name": "resonance",
       "description": "A premium offline music player for your own music files on Windows: smart mixes, synced lyrics, gapless playback, crossfade, EQ, playlists and free legal downloads.",
       "language": "TypeScript",
-      "stars": 3,
+      "stars": 4,
       "url": "https://github.com/adi839/resonance",
       "homepage": "https://github.com/adi839/resonance/releases/latest",
-      "updated": "2026-12-13T19:39:08Z",
-      "size": 9671
+      "updated": "2026-12-14T20:28:56Z",
+      "size": 9907
     },
     {
       "name": "Steam-switcher",
@@ -34,6 +34,26 @@
     }
   ],
   "events": [
+    {
+      "text": "Pushed 1 commit to resonance",
+      "date": "2026-12-13T19:33:42Z",
+      "repo": "adi839/resonance"
+    },
+    {
+      "text": "Released a new version of resonance",
+      "date": "2026-12-14T20:28:56Z",
+      "repo": "adi839/resonance"
+    },
+    {
+      "text": "Pushed 1 commit to resonance",
+      "date": "2026-12-13T16:36:00Z",
+      "repo": "adi839/resonance"
+    },
+    {
+      "text": "Pushed 1 commit to resonance",
+      "date": "2026-12-13T12:10:21Z",
+      "repo": "adi839/resonance"
+    },
     {
       "text": "Pushed 1 commit to resonance",
       "date": "2026-12-13T13:12:05Z",
@@ -73,26 +93,6 @@
       "text": "Made resonance public",
       "date": "2026-12-10T00:04:22Z",
       "repo": "adi839/resonance"
-    },
-    {
-      "text": "Pushed 1 commit to anime-widget",
-      "date": "2026-12-08T20:33:10Z",
-      "repo": "adi839/anime-widget"
-    },
-    {
-      "text": "Pushed 1 commit to Steam-switcher",
-      "date": "2026-12-08T20:38:12Z",
-      "repo": "adi839/Steam-switcher"
-    },
-    {
-      "text": "Pushed 1 commit to Steam-switcher",
-      "date": "2026-12-08T16:55:18Z",
-      "repo": "adi839/Steam-switcher"
-    },
-    {
-      "text": "Pushed 1 commit to anime-widget",
-      "date": "2026-12-08T16:54:28Z",
-      "repo": "adi839/anime-widget"
     }
   ]
 }
