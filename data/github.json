@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:59:54.388Z",
+  "generated_at": "2026-12-17T12:56:01.044Z",
   "followers": 1,
   "repos": [
     {
@@ -34,6 +34,11 @@
     }
   ],
   "events": [
+    {
+      "text": "Pushed 1 commit to resonance",
+      "date": "2026-12-16T16:24:15Z",
+      "repo": "adi839/resonance"
+    },
     {
       "text": "Pushed 1 commit to resonance",
       "date": "2026-12-16T16:58:50Z",
@@ -87,11 +92,6 @@
     {
       "text": "Released a new version of resonance",
       "date": "2026-12-13T19:39:08Z",
-      "repo": "adi839/resonance"
-    },
-    {
-      "text": "Released a new version of resonance",
-      "date": "2026-12-13T17:29:33Z",
       "repo": "adi839/resonance"
     }
   ]
