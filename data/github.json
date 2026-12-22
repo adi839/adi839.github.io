@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T17:16:24.264Z",
+  "generated_at": "2026-12-22T23:00:06.438Z",
   "followers": 1,
   "repos": [
     {
       "name": "resonance",
       "description": "A premium offline music player for your own music files on Windows: smart mixes, synced lyrics, gapless playback, crossfade, EQ, playlists and free legal downloads.",
       "language": "TypeScript",
-      "stars": 4,
+      "stars": 5,
       "url": "https://github.com/adi839/resonance",
       "homepage": "https://github.com/adi839/resonance/releases/latest",
       "updated": "2026-12-19T23:48:12Z",
@@ -16,7 +16,7 @@
       "name": "Steam-switcher",
       "description": "Switch Steam accounts in one click: no passwords, automatic ban check, games & hours, 6 themes. Windows.",
       "language": "Python",
-      "stars": 2,
+      "stars": 3,
       "url": "https://github.com/adi839/Steam-switcher",
       "homepage": "",
       "updated": "2026-12-08T20:38:11Z",
@@ -26,7 +26,7 @@
       "name": "anime-widget",
       "description": "Windows 11 desktop widget: your MyAnimeList / AniList Watching and Plan to Watch anime with airing countdowns + native notifications for new episodes and new seasons",
       "language": "Python",
-      "stars": 3,
+      "stars": 4,
       "url": "https://github.com/adi839/anime-widget",
       "homepage": "",
       "updated": "2026-12-08T20:33:39Z",
